@@ -1,10 +1,10 @@
-# 网络安全实战项目：FalconEye + 自建靶场
+# FalconEye · 半自动 Web 漏洞扫描器（网络安全实战项目 + 自建靶场）
 
 [![Tests](https://github.com/shanbanghuang/FalconEye/actions/workflows/tests.yml/badge.svg)](https://github.com/shanbanghuang/FalconEye/actions/workflows/tests.yml)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2563eb.svg)](https://www.python.org/)
 [![License MIT](https://img.shields.io/badge/License-MIT-16a34a.svg)](LICENSE)
 
-一个**可直接上手的一整套 Web 漏洞挖掘流程**——半自动扫描器 + 自建靶场，纯 Python，面向授权范围内的安全测试、CTF 练习与 SRC 报告辅助。
+一个**可直接上手的半自动 Web 漏洞扫描器（Web Vulnerability Scanner）** + 自建靶场，纯 Python 编写，覆盖 **19 类**常见 Web 漏洞检测 —— XSS、SQL 注入（SQL Injection）、命令注入（Command Injection）、SSRF、SSTI 模板注入、XXE 外部实体、CORS 配置错误、CSRF、JSONP 泄露、开放重定向、文件上传、路径穿越 / LFI 等，支持 Markdown / HTML 双格式报告与登录态扫描，面向授权范围内的安全测试、CTF 练习与 SRC 漏洞报告辅助。
 
 ## 桌面版 exe（双击即用，无需装环境）
 

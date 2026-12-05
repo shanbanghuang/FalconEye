@@ -4,7 +4,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2563eb.svg)](https://www.python.org/)
 [![License MIT](https://img.shields.io/badge/License-MIT-16a34a.svg)](LICENSE)
 
-A complete, ready-to-use web vulnerability discovery workflow: a semi-automated scanner plus a self-contained vulnerable lab, pure Python, for authorized security testing, CTF practice, and SRC report assistance.
+A complete, ready-to-use semi-automated **web vulnerability scanner** plus a self-contained vulnerable lab, pure Python. Covers **19 classes** of common web vulnerabilities — XSS, SQL Injection, Command Injection, SSRF, SSTI, XXE, CORS misconfiguration, CSRF, JSONP leakage, open redirect, file upload, path traversal / LFI — with Markdown/HTML reports, authenticated scanning, and 28 unit tests. For authorized security testing, CTF practice, and SRC report assistance.
 
 ## Quick Start
 
