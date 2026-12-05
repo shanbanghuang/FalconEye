@@ -1,0 +1,33 @@
+# 虚拟环境
+venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 数据库（运行时生成）
+lab/users.db
+lab_fixed/users.db
+
+# 报告输出（运行时生成）
+falconeye/reports/
+falconeye/reports_*/
+reports/
+
+# PyInstaller 打包产物
+build/
+dist/
+
+# 运行时数据
+lab_data/
+
+# 靶场上传测试产生的临时文件
+lab/files/falconeye_test*
+
+# 打包产物
+*.zip
+
+# 日志与系统文件
+*.log
+.DS_Store
