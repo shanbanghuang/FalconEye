@@ -1,5 +1,9 @@
 # FalconEye — Semi-automated Web Vulnerability Scanner
 
+[![Tests](https://github.com/shanbanghuang/FalconEye/actions/workflows/tests.yml/badge.svg)](https://github.com/shanbanghuang/FalconEye/actions/workflows/tests.yml)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2563eb.svg)](https://www.python.org/)
+[![License MIT](https://img.shields.io/badge/License-MIT-16a34a.svg)](LICENSE)
+
 A complete, ready-to-use web vulnerability discovery workflow: a semi-automated scanner plus a self-contained vulnerable lab, pure Python, for authorized security testing, CTF practice, and SRC report assistance.
 
 ## Quick Start
